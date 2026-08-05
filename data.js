@@ -24,22 +24,72 @@ var APP_DATA = {
       ],
       "faceSize": 1500,
       "initialViewParameters": {
-        "yaw": 0.01679559529913277,
-        "pitch": 0,
+        "yaw": 0.0013572516414388502,
+        "pitch": 0.009398784133836102,
         "fov": 1.3365071038314758
       },
       "linkHotspots": [
         {
-          "yaw": 1.5158341098984192,
-          "pitch": 0.3661187654553313,
+          "yaw": 1.5516419255629268,
+          "pitch": 0.10624573596824405,
           "rotation": 0,
-          "target": "1-360_02-reception-lounge"
+          "target": "2-360_02-reception-lounge"
+        },
+        {
+          "yaw": 3.1327486610724975,
+          "pitch": 0.20462066993665573,
+          "rotation": 0,
+          "target": "1-360_00-outside-01"
+        },
+        {
+          "yaw": 0.7106654854429504,
+          "pitch": 0.14109467293149613,
+          "rotation": 0,
+          "target": "3-360_03-reception-hall"
         }
       ],
       "infoHotspots": []
     },
     {
-      "id": "1-360_02-reception-lounge",
+      "id": "1-360_00-outside-01",
+      "name": "360_00 Outside 01",
+      "levels": [
+        {
+          "tileSize": 256,
+          "size": 256,
+          "fallbackOnly": true
+        },
+        {
+          "tileSize": 512,
+          "size": 512
+        },
+        {
+          "tileSize": 512,
+          "size": 1024
+        },
+        {
+          "tileSize": 512,
+          "size": 2048
+        }
+      ],
+      "faceSize": 2000,
+      "initialViewParameters": {
+        "pitch": 0,
+        "yaw": 0,
+        "fov": 1.5707963267948966
+      },
+      "linkHotspots": [
+        {
+          "yaw": -3.130139241583988,
+          "pitch": -0.04144792769468353,
+          "rotation": 0,
+          "target": "0-360_01-reception-lobby"
+        }
+      ],
+      "infoHotspots": []
+    },
+    {
+      "id": "2-360_02-reception-lounge",
       "name": "360_02 Reception Lounge",
       "levels": [
         {
@@ -68,22 +118,22 @@ var APP_DATA = {
       },
       "linkHotspots": [
         {
-          "yaw": 3.060559635022731,
-          "pitch": 0.34167851299524266,
+          "yaw": 3.088955058310612,
+          "pitch": 0.16726351715582233,
           "rotation": 0,
           "target": "0-360_01-reception-lobby"
         },
         {
-          "yaw": -1.572755177407478,
-          "pitch": 0.40706878006030145,
+          "yaw": -1.536895926974923,
+          "pitch": 0.2383825385274747,
           "rotation": 0,
-          "target": "2-360_03-reception-hall"
+          "target": "3-360_03-reception-hall"
         }
       ],
       "infoHotspots": []
     },
     {
-      "id": "2-360_03-reception-hall",
+      "id": "3-360_03-reception-hall",
       "name": "360_03 Reception Hall",
       "levels": [
         {
@@ -112,28 +162,34 @@ var APP_DATA = {
       },
       "linkHotspots": [
         {
-          "yaw": -3.0882966757510264,
-          "pitch": 0.35720328933295775,
+          "yaw": 3.0139875595911745,
+          "pitch": 0.15420499537042787,
           "rotation": 0,
-          "target": "1-360_02-reception-lounge"
+          "target": "2-360_02-reception-lounge"
         },
         {
-          "yaw": -2.1635466258430167,
-          "pitch": 0.25636605303563087,
+          "yaw": -2.2852346894961038,
+          "pitch": 0.13762873410239784,
           "rotation": 0,
           "target": "0-360_01-reception-lobby"
         },
         {
-          "yaw": 1.6106046899879836,
-          "pitch": 0.2722827631230995,
+          "yaw": -2.6072348797873968,
+          "pitch": 0.010550939448982888,
           "rotation": 0,
-          "target": "3-360_04-reception-bar"
+          "target": "1-360_00-outside-01"
+        },
+        {
+          "yaw": 1.5982814189646426,
+          "pitch": 0.21430068058483975,
+          "rotation": 0,
+          "target": "4-360_04-reception-bar"
         }
       ],
       "infoHotspots": []
     },
     {
-      "id": "3-360_04-reception-bar",
+      "id": "4-360_04-reception-bar",
       "name": "360_04 Reception Bar",
       "levels": [
         {
@@ -162,10 +218,10 @@ var APP_DATA = {
       },
       "linkHotspots": [
         {
-          "yaw": -3.08852568108051,
-          "pitch": 0.34012297874518005,
+          "yaw": -3.1028497182405026,
+          "pitch": 0.2597242023697639,
           "rotation": 0,
-          "target": "2-360_03-reception-hall"
+          "target": "3-360_03-reception-hall"
         }
       ],
       "infoHotspots": []
